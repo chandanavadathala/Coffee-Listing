@@ -1,0 +1,60 @@
+.coffee-card {
+  background: #111; /* dark card against black background */
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+  color: #fff;
+}
+
+.coffee-image {
+  position: relative;
+}
+
+.coffee-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Popular badge on image */
+.popular-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #f97316; /* orange */
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Coffee name and price */
+.coffee-name {
+  margin: 12px 0 6px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.coffee-price {
+  font-size: 16px;
+  margin: 4px 0;
+  color: #facc15; /* yellow price */
+}
+
+/* Sold Out BELOW price */
+.sold-out {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+/* Rating text */
+.coffee-rating {
+  font-size: 14px;
+  margin-top: 4px;
+  color: #ccc;
+}
+
